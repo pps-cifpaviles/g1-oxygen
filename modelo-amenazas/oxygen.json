@@ -1,0 +1,1373 @@
+{
+  "version": "2.6.2",
+  "summary": {
+    "title": "Oxygen — Equipo 1",
+    "owner": "Ivan",
+    "description": "Aplicación Oxygen compuesta de web (Nginx), api (Node.js + Express), mongo (MongoDB 7) y volumen mongo-data en Docker Compose sobre Ubuntu Server.",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "En el aula",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [
+          {
+            "position": {
+              "x": 300,
+              "y": 20
+            },
+            "size": {
+              "width": 870,
+              "height": 470
+            },
+            "attrs": {
+              "text": {
+                "text": "Ubuntu Server"
+              },
+              "body": {
+                "strokeWidth": 2,
+                "strokeDasharray": "4 3",
+                "stroke": "#333333"
+              },
+              "label": {
+                "text": "Ubuntu Server"
+              },
+              "headerText": {
+                "text": "Ubuntu Server"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": 0,
+            "id": "901513cb-7c3c-463d-a416-220f50e73684",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Ubuntu Server",
+              "description": "Frontera de confianza",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "containedElements": [
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372",
+                "057e9816-56bb-4070-8bf6-f8e621058c5c",
+                "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0",
+                "c2c6eb50-5e4f-4381-962b-6e663b2641bf",
+                "d889e7a5-057a-45f9-a346-04601f59bff4"
+              ],
+              "crossingFlows": [
+                "41d6208c-196f-4399-b39e-9412ba44aae8",
+                "1c53331c-7c09-4b65-a610-7268363b230d",
+                "336e0f64-1d44-4c81-97c2-e50549a7d043",
+                "33b9a7d9-770b-4b36-8d42-0562bec1eeba"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 330,
+              "y": 70
+            },
+            "size": {
+              "width": 520,
+              "height": 390
+            },
+            "attrs": {
+              "text": {
+                "text": "Red de Docker Compose"
+              },
+              "body": {
+                "strokeWidth": 2,
+                "strokeDasharray": "4 3",
+                "stroke": "#333333"
+              },
+              "label": {
+                "text": "Red de Docker Compose"
+              },
+              "headerText": {
+                "text": "Red de Docker Compose"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "zIndex": 1,
+            "id": "f4362ca6-cf8f-40d5-b02f-7af81898e372",
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Red de Docker Compose",
+              "description": "Frontera de confianza",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "containedElements": [
+                "057e9816-56bb-4070-8bf6-f8e621058c5c",
+                "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0",
+                "c2c6eb50-5e4f-4381-962b-6e663b2641bf"
+              ],
+              "crossingFlows": [
+                "41d6208c-196f-4399-b39e-9412ba44aae8",
+                "1c53331c-7c09-4b65-a610-7268363b230d",
+                "336e0f64-1d44-4c81-97c2-e50549a7d043",
+                "33b9a7d9-770b-4b36-8d42-0562bec1eeba",
+                "333631e5-edf7-4ce8-98ca-3cc0d5c5d584",
+                "26db779c-ca46-4c55-8703-37091b4b356f"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 30,
+              "y": 230
+            },
+            "size": {
+              "width": 180,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Navegador del usuario (React)"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "338b7319-1ea9-4cc3-84bf-66adebe502de"
+                },
+                {
+                  "group": "right",
+                  "id": "b5eb646f-a403-43fa-829f-bb91f22149a8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "e8713fbe-71b9-4e24-a7fe-1bafc9b5aa67"
+                },
+                {
+                  "group": "left",
+                  "id": "adae9926-b93e-4728-8a1f-1e0dea705476"
+                }
+              ]
+            },
+            "id": "3eb45bf3-7154-469a-8604-f240d8d5540c",
+            "data": {
+              "type": "tm.Actor",
+              "name": "Navegador del usuario (React)",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "threats": [
+                {
+                  "id": "f99d5849-8e07-4e7c-9338-3c961d4cd63c",
+                  "title": "Robo del token de sesión por XSS",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Un atacante puede robar el token JWT en el Navegador del usuario (React) porque el token se guarda en sessionStorage, accesible desde JavaScript, y no hay una política CSP estricta, lo que provoca el secuestro de la sesión.",
+                  "mitigation": "Sanear la salida, aplicar CSP, acortar la vida del token o usar cookies HttpOnly y Secure.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": ""
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 550,
+              "y": 140
+            },
+            "size": {
+              "width": 160,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "web (Nginx)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "dbb15c5e-47ca-4df3-acb0-0b10485ba0bc"
+                },
+                {
+                  "group": "right",
+                  "id": "1a0eed54-2a16-4c0b-a92f-385224d0db92"
+                },
+                {
+                  "group": "bottom",
+                  "id": "ede39066-a74c-42e8-9907-3f3a66b781bd"
+                },
+                {
+                  "group": "left",
+                  "id": "f015cec1-e6dd-40c4-ad43-962690ad428b"
+                }
+              ]
+            },
+            "id": "057e9816-56bb-4070-8bf6-f8e621058c5c",
+            "data": {
+              "type": "tm.Process",
+              "name": "web (Nginx)",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 430,
+              "y": 360
+            },
+            "size": {
+              "width": 160,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "api (Node.js + Express)"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "8672d600-1ad8-44e6-8f69-c2baac0d47c6"
+                },
+                {
+                  "group": "right",
+                  "id": "903e6cc1-dbcf-4f06-b370-106fc26287f8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "dd7bf49b-6924-492f-9c7c-56d854df33b2"
+                },
+                {
+                  "group": "left",
+                  "id": "8232cfc2-448c-4969-813c-927d740595d0"
+                }
+              ]
+            },
+            "id": "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0",
+            "data": {
+              "type": "tm.Process",
+              "name": "api (Node.js + Express)",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "threats": [
+                {
+                  "id": "28471e9f-98ed-4430-9344-7484143eb7ff",
+                  "title": "Falsificación de tokens JWT",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Un atacante externo puede firmar tokens JWT falsos en la api (Node.js + Express) porque el secreto JWT es débil o se ha filtrado (por ejemplo, un fichero .env subido al repositorio), lo que provoca que se haga pasar por otro usuario o administrador.",
+                  "mitigation": "Generar un secreto largo y aleatorio, guardarlo solo en variables de entorno, añadir .env al .gitignore y rotar el secreto si se filtra.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                },
+                {
+                  "id": "5ef9c72b-393b-4c21-96d3-e6e9a4c959c4",
+                  "title": "Falta de trazabilidad de acciones",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Un usuario puede negar haber creado o borrado actividades en la api porque no se registra ninguna petición (morgan se importa en service.js pero no se usa) ni se guarda quién hace cada acción, lo que provoca que no se pueda demostrar un uso indebido.",
+                  "mitigation": "Registrar usuario, acción, IP y hora en logs de auditoría protegidos contra modificación.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": ""
+                },
+                {
+                  "id": "8eb996ae-a520-4931-897e-655f75610300",
+                  "title": "Información sensible en los logs de arranque",
+                  "status": "Mitigated",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Un usuario con acceso a los logs puede obtener el usuario y la URI de MongoDB en la api porque el servicio escribía esos datos de conexión al arrancar, lo que provoca la fuga de datos de conexión a la base de datos.",
+                  "mitigation": "Mitigada en la versión 0.2.1 (PR #14, issue #2): la api ya solo escribe \"Conectando a MongoDB…\" sin usuario ni URI. Además, restringir el acceso a los logs del contenedor.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": ""
+                },
+                {
+                  "id": "087fa8f2-0ffb-4d4b-b323-615b5e5af4be",
+                  "title": "Rutas de la api sin control de acceso",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "Un usuario sin token puede leer, crear y borrar actividades de cualquier usuario en la api porque las rutas de /api/activities no usan el middleware protect y toman el userId de la URL sin compararlo con el del token, lo que provoca la fuga y modificación de datos ajenos.",
+                  "mitigation": "Aplicar protect a todas las rutas de /api/activities, tomar el userId del token (req.user) y no de la URL, y corregir protect, que hoy falla porque instancia AuthValidator como si fuera una clase.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": ""
+                }
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 690,
+              "y": 310
+            },
+            "size": {
+              "width": 160,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "mongo (MongoDB 7)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "37b9900a-3e18-423c-93b0-b6b63c73d5b6"
+                },
+                {
+                  "group": "right",
+                  "id": "7734674d-e41c-4c30-9521-ab80b9b03ee6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "cf5e21e8-20e4-4213-8f8e-4d7c22d381d2"
+                },
+                {
+                  "group": "left",
+                  "id": "6acc65b3-2c1c-4513-b6e1-743cdf73494d"
+                }
+              ]
+            },
+            "id": "c2c6eb50-5e4f-4381-962b-6e663b2641bf",
+            "data": {
+              "type": "tm.Process",
+              "name": "mongo (MongoDB 7)",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1000,
+              "y": 280
+            },
+            "size": {
+              "width": 150,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Volumen mongo-data"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "5ad13c36-9e7b-400e-9cce-5f2d4644ebaf"
+                },
+                {
+                  "group": "right",
+                  "id": "8dc16df6-4932-40b5-9269-2d59882a2dca"
+                },
+                {
+                  "group": "bottom",
+                  "id": "75fc4595-5c18-450b-b9ea-cdd3b8c5cd3e"
+                },
+                {
+                  "group": "left",
+                  "id": "c5f92de9-62fc-438b-9ed7-1d11d31f250e"
+                }
+              ]
+            },
+            "id": "d889e7a5-057a-45f9-a346-04601f59bff4",
+            "data": {
+              "type": "tm.Store",
+              "name": "Volumen mongo-data",
+              "description": "",
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "threats": [
+                {
+                  "id": "a8015b5c-c6ca-4c11-9322-9f2e655942f4",
+                  "title": "Lectura de los datos del volumen desde el host",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Un usuario con acceso al sistema Ubuntu Server puede leer los ficheros en el Volumen mongo-data porque los datos de MongoDB se guardan sin cifrar en el disco del host, lo que provoca la exposición de los datos de los usuarios.",
+                  "mitigation": "Restringir permisos del volumen y del host, cifrar el disco y no dar acceso al grupo docker a usuarios no autorizados.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": ""
+                },
+                {
+                  "id": "021a0aa5-a2eb-4d1c-a59c-8b57af3bd877",
+                  "title": "Modificación de la base de datos persistida",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Un usuario con permisos sobre el host puede alterar los ficheros en el Volumen mongo-data porque no hay controles de integridad ni copias de seguridad verificadas, lo que provoca datos corruptos o manipulados.",
+                  "mitigation": "Limitar permisos sobre el volumen, hacer copias de seguridad periódicas y comprobar su integridad.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 11,
+                  "score": ""
+                }
+              ],
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": true,
+              "storesInventory": false
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Petición de la interfaz (puerto 3000)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP",
+              "threats": [],
+              "trustBoundaryIds": [
+                "901513cb-7c3c-463d-a416-220f50e73684",
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Petición de la interfaz (puerto 3000)"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "41d6208c-196f-4399-b39e-9412ba44aae8",
+            "visible": true,
+            "source": {
+              "cell": "3eb45bf3-7154-469a-8604-f240d8d5540c"
+            },
+            "target": {
+              "cell": "057e9816-56bb-4070-8bf6-f8e621058c5c"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Archivos de la interfaz React",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP",
+              "threats": [
+                {
+                  "id": "cda742f8-9ebd-4b54-9191-9632142a25f5",
+                  "title": "Alteración de la interfaz en tránsito",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Un atacante en la red puede modificar los archivos JavaScript servidos por web en el flujo hacia el navegador porque se transmiten por HTTP sin cifrado ni integridad, lo que provoca que se ejecute código malicioso en el navegador del usuario.",
+                  "mitigation": "Servir la interfaz por HTTPS y añadir cabeceras de seguridad como Content-Security-Policy.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [
+                "901513cb-7c3c-463d-a416-220f50e73684",
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Archivos de la interfaz React"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "1c53331c-7c09-4b65-a610-7268363b230d",
+            "visible": true,
+            "source": {
+              "cell": "057e9816-56bb-4070-8bf6-f8e621058c5c"
+            },
+            "target": {
+              "cell": "3eb45bf3-7154-469a-8604-f240d8d5540c"
+            },
+            "vertices": [
+              {
+                "x": 370,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Credenciales y peticiones /api con token JWT (puerto 8000)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP",
+              "threats": [
+                {
+                  "id": "6f189b18-44fb-4271-bff5-1e4b6cc729e7",
+                  "title": "Credenciales y token en claro por HTTP",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Un atacante situado en la red puede capturar credenciales y tokens JWT en el flujo hacia la api (puerto 8000) porque las comunicaciones usan HTTP sin cifrar, lo que provoca el robo de cuentas.",
+                  "mitigation": "Poner un proxy inverso con HTTPS/TLS delante de web y api y redirigir HTTP a HTTPS.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                },
+                {
+                  "id": "dd7a1f50-b238-4046-8cdb-52462e00f371",
+                  "title": "Saturación de la api con peticiones",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "Un atacante remoto puede enviar miles de peticiones en el flujo hacia la api (puerto 8000) porque no hay límite de tasa ni de tamaño de petición, lo que provoca que la aplicación deje de responder a los usuarios legítimos.",
+                  "mitigation": "Aplicar rate limiting, límites de tamaño de petición y monitorización del tráfico.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [
+                "901513cb-7c3c-463d-a416-220f50e73684",
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Credenciales y peticiones /api con token JWT (puerto 8000)"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "336e0f64-1d44-4c81-97c2-e50549a7d043",
+            "visible": true,
+            "source": {
+              "cell": "3eb45bf3-7154-469a-8604-f240d8d5540c"
+            },
+            "target": {
+              "cell": "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0"
+            },
+            "vertices": [
+              {
+                "x": 380,
+                "y": 350
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Consultas y escrituras (mongo:27017)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "MongoDB/TCP",
+              "threats": [
+                {
+                  "id": "21cad398-aa32-4857-922a-0e1df378d669",
+                  "title": "Inyección NoSQL en consultas a MongoDB",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Un atacante anónimo puede enviar operadores de MongoDB como {\"$ne\": null} en el campo username en el flujo de la api a mongo porque el login pasa req.body.username a findOne sin comprobar que sea texto, lo que provoca que la consulta seleccione cuentas que no ha nombrado y facilite la fuerza bruta de contraseñas.",
+                  "mitigation": "Validar que username sea una cadena (isString en express-validator), activar sanitizeFilter en Mongoose y rechazar claves que empiecen por $.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                },
+                {
+                  "id": "3ef89513-78cb-442e-8f7e-001b6cb5b7e3",
+                  "title": "La API pierde acceso a MongoDB tras un cambio de configuración",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "Un operador puede dejar sin servicio las funciones de Oxygen que guardan o consultan actividades en la API porque un cambio incorrecto en la configuración de conexión puede impedir que llegue a MongoDB, lo que provoca que los usuarios no puedan consultar ni guardar sus actividades.",
+                  "mitigation": "Revisar la configuración antes de desplegar y comprobar después que la API puede leer y escribir en MongoDB. Si la comprobación falla, recuperar la configuración anterior.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 13,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1
+              }
+            },
+            "labels": [
+              "Consultas y escrituras (mongo:27017)"
+            ],
+            "id": "71ed0851-bf99-4388-a05f-d60ad66d87e9",
+            "visible": true,
+            "source": {
+              "cell": "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0"
+            },
+            "target": {
+              "cell": "c2c6eb50-5e4f-4381-962b-6e663b2641bf"
+            },
+            "vertices": [
+              {
+                "x": 600,
+                "y": 300
+              },
+              {
+                "x": 620,
+                "y": 300
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Resultados de las consultas",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "MongoDB/TCP",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Resultados de las consultas"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "63d9ae52-22fb-45d5-8266-01b684998395",
+            "visible": true,
+            "source": {
+              "cell": "c2c6eb50-5e4f-4381-962b-6e663b2641bf"
+            },
+            "target": {
+              "cell": "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0"
+            },
+            "vertices": [
+              {
+                "x": 670,
+                "y": 440
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Token JWT y datos de respuesta",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": true,
+              "protocol": "HTTP",
+              "threats": [
+                {
+                  "id": "dd278d05-b3a1-4681-a812-4d114636b815",
+                  "title": "El login devuelve el hash de la contraseña",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Un atacante que intercepte o vea la respuesta puede obtener el hash bcrypt de la contraseña en el flujo Token JWT y datos de respuesta porque /api/auth/login y /api/users/addUser devuelven el documento completo del usuario, lo que provoca que pueda intentar romper el hash sin conexión.",
+                  "mitigation": "Devolver solo id, username y token, o marcar el campo password con select: false en el modelo User.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 12,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [
+                "901513cb-7c3c-463d-a416-220f50e73684",
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Token JWT y datos de respuesta"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "33b9a7d9-770b-4b36-8d42-0562bec1eeba",
+            "visible": true,
+            "source": {
+              "cell": "f7df3a80-c9c2-4a58-b1d4-9755b2df52e0"
+            },
+            "target": {
+              "cell": "3eb45bf3-7154-469a-8604-f240d8d5540c",
+              "port": "e8713fbe-71b9-4e24-a7fe-1bafc9b5aa67"
+            },
+            "vertices": [
+              {
+                "x": 300,
+                "y": 440
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "classic"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Escritura de datos en /data/db",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "Sistema de ficheros",
+              "threats": [],
+              "trustBoundaryIds": [
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Escritura de datos en /data/db"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "333631e5-edf7-4ce8-98ca-3cc0d5c5d584",
+            "visible": true,
+            "source": {
+              "cell": "c2c6eb50-5e4f-4381-962b-6e663b2641bf"
+            },
+            "target": {
+              "cell": "d889e7a5-057a-45f9-a346-04601f59bff4"
+            },
+            "vertices": [
+              {
+                "x": 870,
+                "y": 280
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "classic"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Lectura de datos persistidos",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "Sistema de ficheros",
+              "threats": [],
+              "trustBoundaryIds": [
+                "f4362ca6-cf8f-40d5-b02f-7af81898e372"
+              ]
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Lectura de datos persistidos"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "26db779c-ca46-4c55-8703-37091b4b356f",
+            "visible": true,
+            "source": {
+              "cell": "d889e7a5-057a-45f9-a346-04601f59bff4"
+            },
+            "target": {
+              "cell": "c2c6eb50-5e4f-4381-962b-6e663b2641bf",
+              "port": "cf5e21e8-20e4-4213-8f8e-4d7c22d381d2"
+            },
+            "vertices": [
+              {
+                "x": 940,
+                "y": 420
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Adrian",
+    "threatTop": 13
+  }
+}
